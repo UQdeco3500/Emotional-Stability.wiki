@@ -1,11 +1,11 @@
 Welcome to the Emotional-Stability wiki!
 DECO 3500 Progress Documentation
-目前进度和工作记录
+Current progress and work record
 
 2.Research
 1. background Research
 第一阶段结合pair工作的文献研究、小组讨论迭代的结果，presentation
-（谁高兴就把信息粘过来，我懒得搞 — solar）
+
 
 
 
@@ -30,7 +30,7 @@ MOBILE Context-specific Context-diverse Context-independent Context-aware Locati
 
 
 
-2.竞品分析
+2.Similar application analysis
 
 音疗（频率432hz，五音疗疾）
 戒指效应（拨弄小物件转移注意力、纾解压力）
