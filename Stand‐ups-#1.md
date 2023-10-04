@@ -72,19 +72,21 @@ Are there specific areas or topics where you feel your anxiety has a greater imp
 Ask users what they think about the approach we are currently exploring (the ring effect, which works on the principle of pulling away from self-perspective thinking and shifting attention) or ask them what approach they tend to favour to solve the problem?
 
 # 4. Interview Transcript
-*** Participant A.**
+**Participant A.**
 Feeling bad and embarrassed when speaking in front of many people, probably because the language is not native. Don't want to build deep friendships with classmates, but have to be with them. Feeling like an outsider when friends are saying hello.
 Will choose to play social apps and avoid socialising with people in real life in order to avoid socialising with people in the same school. For classroom activities, will choose to avoid or even skip class.
 For ways to relieve anxiety, feel that technology cannot provide help and consider it a psychological problem. But will choose to vent by posting to friends, feeling much better that someone is listening. Will also choose to seek spiritual solace through fortune telling, I Ching and Tarot cards. Alternatively, listening to Joyful Circle Dance or Li Chi can bring some comfort.
 For relevant stakeholders, it feels like the teacher wants everyone to be involved, but some people are just naturally introverted and don't like to talk. For group work, no matter how long or short it is, they don't want to participate.
 For the ring effect, while it may help in the short term, it doesn't get to the root of the problem.
-*** Participant B.**
+
+**Participant B.**
 Stresses when participating in a new class without someone familiar being there. Fear of not fitting in with the class. Or feel annoyed when someone tries to discuss sensitive issues that don't agree with their views.
 To cope with these situations, one would choose to pretend that everything is normal and try to talk to the friendly people sitting around. For those who are deliberately looking for trouble, one would choose to change the subject or pretend not to have heard.
 When faced with these troubling situations, one would choose to watch a film or TikTok to distract oneself or listen to some soft music or R&B to relax.
 It is hoped that the University will put rules in place to prevent troubling situations from occurring during lectures. Would choose to report if someone discusses sensitive topics that offend them.
 Consider yourself to have only mild to moderate anxiety. Sometimes anxiety can make one feel depressed and unable to do anything, which may reduce learning.
-*** Participant C.**
+
+**Participant C.**
 Dislikes social situations where there are too many people and finds them noisy and boring. However, such occasions are unavoidable in life. Chooses to avoid interacting with people, but responds out of politeness, which can increase anxiety.
 Trying to find the most familiar person in the crowd, turning large-scale socialising into private socialising, and then only talking to that person.
 For technology, one would choose to find a quiet place to listen to a song. Music can lighten the mood.
