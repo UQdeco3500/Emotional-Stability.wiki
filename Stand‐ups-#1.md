@@ -5,7 +5,36 @@ Definition focuses on how many people suffer from it but assumes an understandin
 Design Opportunity lacks alignment with social and mobile concerns - while a wearable device is mobile in that it is moveable, there is little in the opportunity description that addresses the social & mobile contexts the wearer finds themselves in. 
 You allude to it being context-aware; but would benefit from some scenarios to explain how that might play out. There is interesting possibilities in it knowing where you are and what you are supposed to be doing. Detecting anxiety predictably through a wearable is very difficult as the same physiological markers can be confused with other reasons (ie. physical exertion). Your concept description alludes to a wide spectrum of anxiety impact. Those with debilitating anxiety would have quite different needs to those with a more manageable level. It's worth expanding on the "in place of" or "while I wait for" professional help aspect of this - how could multiple users engage here to provide support/relief to each other? In terms of your user research, it's worth considering methods in addition to interviews - social anxiety may impact interviews and you may be able to get deeper insights through diary studies or cultural probes. While usability is important, what you should ultimately be testing is whether the proposed concept makes a difference in that social context. | Any form of anxiety is a very complex issue to address. Understanding your target audience and anxiety is the key to proposing a meaningful and helpful concept. If your audience often doesn't even know that they experience anxiety, that they can be helped, and there is nothing wrong with them (which is their norm), is there an approach to help the audience realise that? Can you talk to someone to understand the issue in a chosen context better? Is there anyone at UQ you can contact? You also said that existing methods may be very time-consuming. Is there a reason for that? Also, how is your proposed concept social? How is it mobile? For this course, you don't just design a "good" concept but must consider these aspects. | Have briefly mentioned that you performed interviews and observations, however presentation has not unpacked well what were the main insights. While you provided some rationale of why many young people are choosing not to seek professional help, I would still consider whether you want to market your application as substitude for professional help, especially for people with high-level anxiety. Would be good to see more reaserch on the causes of anxiety, and how your solution addresses them. Further consideration of social/mobile component needed.
 
-根据Design Proposal收到的反馈，我们决定丰富我们的背景调查，进行更多针对用户群体的
+Based on the feedback we received from Design Proposal, we decided to enrich our background research:
+
+* We want to clearly define social anxiety, from the feedback we understand that our definition is biased towards how many people suffer from social anxiety but does not describe in detail what social anxiety is, how it manifests itself and the effects it brings. Therefore, we are going to look further into the definition of social anxiety and describe in detail its symptoms, effects and possible causes.
+* We want to focus on a specific social anxiety context and, taking into account feedback suggestions, we will choose a specific socialising scenario, such as the workplace, school or another public place, to clarify the direction of our research and design.
+* We will consider the connection between social and mobility, and our design opportunities will need to place more emphasis on social and mobility considerations. We will revisit our product concepts to ensure that it is not just a "mobile" device, but that it truly takes into account the social and mobile environment in which the user lives.
+
+We do this in addition to background checks:
+
+* Provide specific application scenarios, in order to better understand how our product will work in practice, we will provide several specific application scenarios describing how the product detects and responds to a user's social anxiety.
+* Clarify the positioning of the product, we will not position the product as a replacement for professional help, but rather as an aid to help people who are waiting for professional help or cannot get it.
+* More detailed user survey results We will share our user survey results in more detail in our next report, including key insights from the interviews and observations, and how these insights influenced our design decisions.
+
+In summary, we thank the teaching team for their valuable feedback and have decided to make improvements in several of the areas mentioned above to ensure that our design proposals are better and more compelling.
+
+> Original Version:
+根据Design Proposal收到的反馈，我们决定丰富我们的背景调查：
+
+我们要明确定义社交焦虑，从反馈中我们了解到，我们的定义偏重于多少人受到社交焦虑的困扰，但没有详细描述社交焦虑是什么、如何表现以及它带来的影响。因此，我们将进一步研究社交焦虑的定义，并详细描述其症状、影响和可能的原因。
+我们要聚焦具体的社交焦虑背景，考虑到反馈的建议，我们将选择一个具体的社交场景，如职场、学校或其他公共场所，来明确我们的研究和设计方向。
+我们将会考虑社交和移动性的关联，我们的设计机会需要更加重视社交和移动性的考虑。我们会重新审视我们的产品概念，确保它不仅仅是一个“移动”设备，而是真正地考虑到用户所处的社交和移动环境。
+
+在背景调查之外，我们还会进行这些工作：
+
+提供具体的应用场景，为了让人更好地理解我们的产品如何在实际中工作，我们将提供几个具体的应用场景，描述产品如何检测和应对用户的社交焦虑。
+明确产品的定位，我们不会将产品定位为专业帮助的替代品，而是一个辅助工具，帮助那些正在等待专业帮助或不能获得专业帮助的人们。
+更详细的用户调查结果，我们将在下次的报告中更详细地分享我们的用户调查结果，包括面试和观察的主要见解，以及这些见解是如何影响我们的设计决策的。
+
+总之，我们感谢教学团队的宝贵反馈，并决定在上述几个方面进行改进，以确保我们的设计提案更加完善和有说服力。
+
+***
 
 
 #  2.Research
