@@ -49,27 +49,24 @@ Meditation May consider using Mindfulness technology
 Skewers
 
 
-# 3. Interview questions
-Explore the causes of anxiety.
+# 3. Interview questions - Explore the causes of anxiety.
+* How do you usually feel in face-to-face social situations or college classroom activities?
+* Can you describe specific situations or triggers that make you feel anxious?
+* Exploring User Coping Styles and Effects.
 
-How do you usually feel in face-to-face social situations or college classroom activities?
-Can you describe specific situations or triggers that make you feel anxious?
-Exploring User Coping Styles and Effects.
+* Have you ever tried to seek support or help with anxiety related to college social life or classroom interactions?
+* If tried, what type of support did you seek and how did it affect your anxiety level?
+* Techniques Focused on Coping with Anxiety.
 
-Have you ever tried to seek support or help with anxiety related to college social life or classroom interactions?
-If tried, what type of support did you seek and how did it affect your anxiety level?
-Techniques Focused on Coping with Anxiety.
+* Can you share some techniques for coping with anxiety in these situations?
+* What worked best for you and why do you think it worked?
+* Explore Relevant Stakeholders.
 
-Can you share some techniques for coping with anxiety in these situations?
-What worked best for you and why do you think it worked?
-Explore Relevant Stakeholders.
+* What specific changes or improvements do you think the university or faculty could make to create a more supportive and anxiety-reducing environment for students during face-to-face interactions and classroom activities?
 
-What specific changes or improvements do you think the university or faculty could make to create a more supportive and anxiety-reducing environment for students during face-to-face interactions and classroom activities?
-Need for the Project.
-
-How does the level of anxiety in university social interactions and classroom settings affect your overall academic performance and engagement?
-Are there specific areas or topics where you feel your anxiety has a greater impact?
-Ask users what they think about the approach we are currently exploring (the ring effect, which works on the principle of pulling away from self-perspective thinking and shifting attention) or ask them what approach they tend to favour to solve the problem?
+* How does the level of anxiety in university social interactions and classroom settings affect your overall academic performance and engagement?
+* Are there specific areas or topics where you feel your anxiety has a greater impact?
+* Ask users what they think about the approach we are currently exploring (the ring effect, which works on the principle of pulling away from self-perspective thinking and shifting attention) or ask them what approach they tend to favour to solve the problem?
 
 # 4. Interview Transcript
 **Participant A.**
