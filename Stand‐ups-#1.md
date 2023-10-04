@@ -38,7 +38,7 @@ In summary, we thank the teaching team for their valuable feedback and have deci
 ***
 
 
-# 2. Research and Interview
+# 2. Research
 1) Background Research
 The results of the first phase of the iteration of the literature research and group discussion in conjunction with the Pair work.
 
@@ -49,7 +49,7 @@ Meditation May consider using Mindfulness technology
 Skewers
 
 
-# 3. Interview questions.
+# 3. Interview questions
 Explore the causes of anxiety.
 
 How do you usually feel in face-to-face social situations or college classroom activities?
