@@ -8,7 +8,7 @@ You allude to it being context-aware; but would benefit from some scenarios to e
 根据Design Proposal收到的反馈，我们决定丰富我们的背景调查，进行更多针对用户群体的
 
 
-2.Research
+#  2.Research
 1. background Research
 第一阶段结合pair工作的文献研究、小组讨论迭代的结果，presentation
 
