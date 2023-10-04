@@ -38,166 +38,57 @@ In summary, we thank the teaching team for their valuable feedback and have deci
 ***
 
 
-#  2.Research
-1. background Research
-第一阶段结合pair工作的文献研究、小组讨论迭代的结果，presentation
+# 2. Research and Interview
+1) Background Research
+The results of the first phase of the iteration of the literature research and group discussion in conjunction with the Pair work.
+
+2) Similar application analysis
+Sound therapy (432hz frequency, five tones for healing)
+Ring effect (fiddling with small objects to divert attention and relieve stress)
+Meditation May consider using Mindfulness technology
+Skewers
 
 
+# 3. Interview questions.
+Explore the causes of anxiety.
 
+How do you usually feel in face-to-face social situations or college classroom activities?
+Can you describe specific situations or triggers that make you feel anxious?
+Exploring User Coping Styles and Effects.
 
+Have you ever tried to seek support or help with anxiety related to college social life or classroom interactions?
+If tried, what type of support did you seek and how did it affect your anxiety level?
+Techniques Focused on Coping with Anxiety.
 
+Can you share some techniques for coping with anxiety in these situations?
+What worked best for you and why do you think it worked?
+Explore Relevant Stakeholders.
 
-SOCIAL Awareness Collaboration Coordination Articulation work Conversation Interaction Mutual learning Presence Activity traces Synchronous/Asynchronous
-MOBILE Context-specific Context-diverse Context-independent Context-aware Location-specific Location-aware Transience Public/private
-社會 意識 協作 協調 銜接工作 對話互動 相互學習 存在 活動痕跡 同步/異步
-移動 上下文特定 上下文多樣化 上下文無關 上下文感知 位置特定 位置感知 瞬態 公共/私有
+What specific changes or improvements do you think the university or faculty could make to create a more supportive and anxiety-reducing environment for students during face-to-face interactions and classroom activities?
+Need for the Project.
 
+How does the level of anxiety in university social interactions and classroom settings affect your overall academic performance and engagement?
+Are there specific areas or topics where you feel your anxiety has a greater impact?
+Ask users what they think about the approach we are currently exploring (the ring effect, which works on the principle of pulling away from self-perspective thinking and shifting attention) or ask them what approach they tend to favour to solve the problem?
 
-
-2.Similar application analysis
-
-音疗（频率432hz，五音疗疾）
-戒指效应（拨弄小物件转移注意力、纾解压力）
-冥想 May consider using Mindfulness technology
-盘串
-
-
-
-3. Interview
-Question layout
-
-1）探寻焦虑与原因
-How do you typically feel when you're in a face-to-face social setting or participating in in-class activities at university? Can you describe any specific situations or triggers that make you feel anxious?
-2）探寻用户的应对方式与效果
-In your experience, have you ever tried to seek support or assistance for your anxiety related to university social life or in-class interactions? If so, what kind of support did you seek, and how did it impact your anxiety levels?
-3）集中于应对焦虑的技术
-Could you share some techniques you use to cope with anxiety in these situations? What has worked well for you, and why do you think it has been effective?
-4）探寻相关利益者
-Are there any specific changes or improvements you believe could be made by the university or instructors to create a more supportive and anxiety-reducing environment for students during face-to-face interactions and in-class activities? Please share your thoughts and suggestions.
-5）项目的必要性（企图证明，焦虑会影响受众的生活、学习表现，因此有必要解决）
-How does your level of anxiety in university social interactions and classroom settings impact your overall academic performance and engagement? Are there specific areas or subjects where you feel your anxiety has a more significant influence?
-
-6）询问用户对于我们目前探索的方法（戒指效应，原理是抽离出自我视角的思考，转移注意力）有什么看法，或者询问他们倾向什么方法可以解决问题？
-
-Interview Scripts
-
-SOCIAL Awareness Collaboration Coordination Articulation work Conversation Interaction Mutual learning Presence Activity traces Synchronous/Asynchronous
-MOBILE Context-specific Context-diverse Context-independent Context-aware Location-specific Location-aware Transience Public/private
-社会 意识 协作 协调 衔接工作 对话互动 相互学习 存在 活动痕迹 同步/异步
-移动 上下文特定 上下文多样化 上下文无关 上下文感知 位置特定 位置感知 瞬态 公共/私有
-SOCIAL
-Conversation 引导冥想->同步冥想 Synchronous
-MOBILE
-焦虑聊天室，分享你的焦虑 Context-specific/Context-diverse （我们读了文献发现）
-
-
-Participant A:
-
-1.不想对那么多人说，觉得我做的垃圾好丢人，可能是不用母语的缘故。我不想认识同学，不想深交。我不得不在那个场景呆着，下课了同学和我吃饭。然后朋友就去这个打招呼，那个打招呼，我就一个人很尴尬的拿着包站在旁边。
-
-2.如何解决，玩社交软件。不跟同校的人社交，避免乱七八糟的事。不跟与自己在同一个现实圈子的人做朋友。课上活动，逃避，不上课。
-
-社交软件选择更多，扁平化的世界，更能选择到和你玩得来的人。
-现实社交的替代方式
-
-3.缓解焦虑的方式 （我不认为技术可以帮助缓解，这是心理问题）
-1）狂发朋友圈发泄 我发了就意味着有人听我说了 默认你们看到了 
-如果有人听我说了 我就会觉得好受很多
-2）算命 易经八卦 塔罗牌 
-3）被鼓励 感情上的支持 我的社交一塌糊涂，不要去解决问题，问题会自己解决的
-4）自残
-5）开车 当你很专注做一个事的时候 可以暂时逃避
-6）听圆舞曲（欢乐古典），李志的歌（又绝望又有希望）
-
-4.相关利益者
-老师希望大家玩起来，享受课堂。但有些人就是内向，不想说话，不想参与。我压力很大。不喜欢破冰活动那种，很多人一起我就会有压力。我在那个环境里不知所措，像个傻子。
-
-小组合作，不论持续多久。我不想参与。对事情没有热情。
-
-5.短暂缓解，表面缓解，似乎成功了，我认为戒指效应有效的，但没有从根源缓解问题，很像那些药物，治标不治本。
-
-这是个很无力的点。隔靴搔痒，表面上好看点。
-
-Participant B:
-
-I feel stressed when I enrol in a new course without anyone that I’m familiar with. I’m afraid I could not be one one of the class.
-Or some people wanna me to show my opinion with some sensitive questions. I remembered one people would like to discuss political question with me, that’s so annoying
-害怕新课程没认识的人
-害怕别人和自己讨论敏感话题
-
-I'm going to try to pretend I’m okay with the situation and then talk with any friendly people who sit around me.  
-I may try to change a topic or just pretend that I’m not listening to that tricky person.
-装没听见 故作坚强
-
-转移注意力I would try to watch moving or tictok to transfer my attention, and not think about the annoying situation. 
-Or I would listen to some smooth music or R&B. 听点柔和的音乐，
-The university had rules to regulate some annoying situations happen in the contact sessions, but it could not work all the time. I would report if someone said some sensitive topic that offense me.
-学校要制定规则去约束不守规矩的人
-Actually, I think I only suffer low to median levels of anxiety. Sometimes the anxiety would make me feel depressed and could not do anything. This may make my study efficiency lower than usual. 
-I found some anxiety is actually unnecessary. 
-低度到中度焦虑
-会让我失去激情做事情，降低学习效率 
-所以还说很想解决焦虑的
-
-Participant C:
-1. 由衷的不喜欢人数过多的社交场合，觉得吵杂，无聊，但在生活中又无法避免。感觉到很吵很无聊后就不想跟人讲话，但是出于礼貌，需要强迫自己回应，导致的焦虑。
-2. 试图找到人群中最熟的人，把多人的社交转化为私密性的社交，然后只和他一个人讲话。能降低一定程度的社交焦虑。
-3. 技术层面上，比如找个安静的地方听歌。听歌或是一些疗愈的音效能舒缓心情。
-4. 不要有强制性的社交活动，尤其是为了社交而社交的活动。更贴近爱好，工作的交互会减少焦虑。
-5. 是很重要。尤其是对于澳洲，美国，加拿大的大学，学生的人种构成有很大的diversity，国际学生的文化背景的差异很大，这个方面也要考虑到。
-6. 转移注意力是一个不错的方法，比如我在演讲的时候会找一个固定观众，全程只看着他，这样会不那么紧张，仿佛就在和他对话。
-1. I do not like social occasions with too many people. I feel noisy and boring, but it is unavoidable in life. After feeling very noisy and boring, I do not want to talk to others, but out of politeness, I need to force myself to respond, resulting in anxiety.
-2. Try to find the person you know best in the crowd, turn a group meeting into a private one, and then only talk to that person. Can reduce a certain level of social anxiety.
-3. Technical aspects, such as finding a quiet place to listen to music. Listening to music can ease the mood.
-4. Don't have obligatory social activities, especially for the sake of social activities. Closer to the hobby, work interaction will reduce anxiety.
-5. It's important. Especially for universities in Australia, the United States and Canada, the ethnic composition of students is very diverse, and the cultural background of international students is very different, which should also be taken into account.
-6. It is a good way to divert attention. For example, when I give a speech, I will find a fixed audience and only look at him during the whole time, so that I will be less nervous and feel as if I am talking with him.
-
-Participant D & E:
-This interview record is a summary of the two interviewers:
-1) Some students with anxiety often feel uneasy and nervous in face-to-face social situations or participating in class activities at the university.
-It is not uncommon to experience high levels of anxiety before and during the following situations.
-Specific triggers that cause interviewer anxiety include:
-A.在大量人群或小组讨论中，我可能会感觉自己正在受到评判或评估。
-B.公开演讲或课堂演讲，我是人们关注的焦点。
-C.需要协作和社交互动的小组项目或活动。
-D.结识新朋友或尝试在陌生的环境中交朋友。
-A. In large crowds or small group discussions, I may feel like I am being judged or evaluated.
-B. Public speaking or classroom speaking, I am the center of attention.
-C. Group projects or activities that require collaboration and social interaction.
-D. Make new friends or try to make friends in an unfamiliar environment.
-2)个人咨询为采访者a提供了应对焦虑的策略和技巧，而支持小组则让b能够与理解我正在经历的事情的同伴建立联系，减少孤立感。
- Both forms of support help in different ways. Individual counseling provided Interviewee A with strategies and techniques for coping with anxiety, while the support group allowed B to connect with peers who understood what I was going through and feel less isolated.
-3)
-Some techniques that work well for interviewers in dealing with anxiety in these situations include:
-1.在社交之前和期间进行深呼吸练习可以平静我的神经。
-2.积极的自言自语，挑战对自己的消极想法和信念。
-3.逐渐接触引起焦虑的情况，让我随着时间的推移建立信心。
-4.时间管理和组织，以减少与学术截止日期和责任相关的压力。
-5.在需要时寻求朋友或教授的帮助和支持，而不是试图独自处理所有事情。
-1. Deep breathing exercises before and during social interactions calm my nerves.
-2. Talk to yourself positively and challenge negative thoughts and beliefs about yourself.
-3. Gradual exposure to anxiety-provoking situations allowed me to build confidence over time.
-4. Time management and organization to reduce stress related to academic deadlines and responsibilities.
-5. Seek help and support from friends or professors when needed rather than trying to handle everything on your own.
-4) There are some changes and improvements that universities and faculty can make to create a more supportive and anxiety-reducing environment for students:
-1.为课堂参与和评估提供明确的期望和指南，以便学生知道会发生什么。
-2.为严重焦虑的学生提供可选或替代的参与方式，例如用书面作业代替口头陈述。
-3.鼓励营造欢迎和包容的课堂氛围，让学生可以轻松地表达自己的想法和想法，而不必担心受到评判。
-4在校园内提供心理健康资源和信息，使学生能够轻松获得咨询和支持服务。
-5.提高教师和学生对心理健康问题的认识和理解，以减少耻辱并鼓励同理心。
-1. Provide clear expectations and guidelines for class participation and assessment so students know what to expect.
-2. Provide students with severe anxiety with optional or alternative ways to participate, such as written assignments instead of oral presentations.
-3. Encourage a welcoming and inclusive classroom atmosphere where students can feel comfortable expressing their thoughts and ideas without fear of judgment.
-4 Provide mental health resources and information on campus so students can easily access counseling and support services.
-5. Increase teacher and student awareness and understanding of mental health issues to reduce stigma and encourage empathy.
-5) Interviewer anxiety has a more pronounced impact on certain areas and topics, such as:
-Class Participation: There may be hesitation to speak or ask questions in class, which may affect the interviewer's understanding of the material and participation in the course.
-课堂参与：可能会犹豫是否在课堂上发言或提问，这可能会影响采访者对材料的理解和对课程的参与。
-小组项目：焦虑会使与队友有效合作变得困难，可能会影响我们的工作质量。
-演讲和公开演讲：在这些情况下的严重焦虑可能会导致采访者的表现不佳和学术信心下降。
-Group Projects: Anxiety can make it difficult to work effectively with teammates and can affect the quality of our work.
-Lectures and public speaking: Severe anxiety in these situations can lead to poor interviewer performance and decreased academic confidence.
+# 4. Interview Transcript
+*** Participant A.**
+Feeling bad and embarrassed when speaking in front of many people, probably because the language is not native. Don't want to build deep friendships with classmates, but have to be with them. Feeling like an outsider when friends are saying hello.
+Will choose to play social apps and avoid socialising with people in real life in order to avoid socialising with people in the same school. For classroom activities, will choose to avoid or even skip class.
+For ways to relieve anxiety, feel that technology cannot provide help and consider it a psychological problem. But will choose to vent by posting to friends, feeling much better that someone is listening. Will also choose to seek spiritual solace through fortune telling, I Ching and Tarot cards. Alternatively, listening to Joyful Circle Dance or Li Chi can bring some comfort.
+For relevant stakeholders, it feels like the teacher wants everyone to be involved, but some people are just naturally introverted and don't like to talk. For group work, no matter how long or short it is, they don't want to participate.
+For the ring effect, while it may help in the short term, it doesn't get to the root of the problem.
+*** Participant B.**
+Stresses when participating in a new class without someone familiar being there. Fear of not fitting in with the class. Or feel annoyed when someone tries to discuss sensitive issues that don't agree with their views.
+To cope with these situations, one would choose to pretend that everything is normal and try to talk to the friendly people sitting around. For those who are deliberately looking for trouble, one would choose to change the subject or pretend not to have heard.
+When faced with these troubling situations, one would choose to watch a film or TikTok to distract oneself or listen to some soft music or R&B to relax.
+It is hoped that the University will put rules in place to prevent troubling situations from occurring during lectures. Would choose to report if someone discusses sensitive topics that offend them.
+Consider yourself to have only mild to moderate anxiety. Sometimes anxiety can make one feel depressed and unable to do anything, which may reduce learning.
+*** Participant C.**
+Dislikes social situations where there are too many people and finds them noisy and boring. However, such occasions are unavoidable in life. Chooses to avoid interacting with people, but responds out of politeness, which can increase anxiety.
+Trying to find the most familiar person in the crowd, turning large-scale socialising into private socialising, and then only talking to that person.
+For technology, one would choose to find a quiet place to listen to a song. Music can lighten the mood.
+Dislikes forced social events, especially those that are social for the sake of socialising. Prefer interactions related to interests or work
 
 
 Meeting log
