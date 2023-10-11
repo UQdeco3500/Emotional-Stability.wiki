@@ -28,6 +28,7 @@ Background:
 The mental health of college students is an important and growing public health problem.
 The results of the patient health questionnaire showed that the prevalence of depression or anxiety among undergraduate and graduate students was 15.6% and 13.0%, respectively. Two percent had attempted suicide in the past four weeks. These findings highlight the need to address mental health issues among young people, particularly those of lower socioeconomic status. The campus community covers more than half of young people and therefore offers a unique opportunity to address mental health issues in this important age group.
 https://onlinelibrary.wiley.com/doi/abs/10.1037/0002-9432.77.4.534?casa_token=TEje0svU-fEAAAAA:7OebSveYUlGa9iOmUwHhOJ8BhuF-ATCGC8qMK6BeQl3Mi5ZP01CAu6iqwcruqLgVp4b3BKOLqnh2JmU- 
+
 Study anxiety is a real phenomenon. 
 There are five potential sources of study anxiety;  exam anxiety, class presentation anxiety, mathematics anxiety, language anxiety and social anxiety.  
 https://eric.ed.gov/?id=EJ1066077 
