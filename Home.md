@@ -20,9 +20,9 @@ Here is a description of our project and a tracking of our progress toward compl
 <img width="976" alt="image" src="https://github.com/UQdeco3500/Emotional-Stability/assets/110361656/f5dc8669-5ebd-4490-af43-e9d664cf6e37">
 
 ## Current progress and work record
-### [Stand-ups # 1](https://github.com/UQdeco3500/Emotional-Stability/wiki/Stand%E2%80%90ups-%231-%E2%80%90-Draft-Idea)
-### Stand-ups #2
-### Meeting Log
+* Stand-ups #1
+* Stand-ups #2
+* Meeting Log
 
 
 
