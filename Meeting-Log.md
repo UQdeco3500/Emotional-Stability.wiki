@@ -97,4 +97,30 @@ Solar：XD
 Bingqian & yuhong：Arduino
 Jiaqi：Research
 
+## Meeting Log 12/09/2023
+
+* Participants: ALL
+* Course task: Design Porcess
+
+**Meeting Preparation**
+
+* Problem to be solved: Documentation, Projecet Details, Arduino Sensor
+* Adjustments to the design process:  Get some feedback from stands-up
+
+**Meeting Discussion**
+
+* Problem Solution：Assigned work load, Buy a new Arduino Sensor
+* Others：Polish Prototype
+
+**Tasks：**
+
+_Rewrite Problem space_: Jiaqi
+_Design Opportunities_：Ivy
+_Roadmap maintain_: Ivy
+_Meeting log_: Ivy
+_Interview Script_: Yuhong
+_Iteration_: Solar
+_Personal_: Bingqian
+_First Research_: Ivy & Solar & Yuhong
+_Second Researc_: Jiaqi
 
