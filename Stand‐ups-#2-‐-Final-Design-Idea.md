@@ -100,4 +100,4 @@ Mutual support: expressing one's anxiety through a small pet/anxiety being taken
 The dialog box ui consists of two parts, one is the traditional text chat interface and the other is the interface to show the status of your pet.
 ### Physical Prototype （Arduino） （Yuhong & Bingqian）
 Trying to use flex sensor, LED light with Arduino to realize the interaction
-The current interaction is using the flex sensor to simulate the touching on the toy, then the LED light would blink. In this case, the user would be aware of the other user is under anxiety conditon.
+The current interaction is using the flex sensor to simulate the touching on the toy, then the LED light would blink. In this case, the user would be aware of the other user is under anxiety condition.
