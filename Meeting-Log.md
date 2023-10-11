@@ -3,6 +3,7 @@
 ### Meeting Log (Date)
 Participants:
 
+
 ### Meeting Preparation
 * Problem to be solved: problem description
 * Adjustments to the design: describe design adjustments
