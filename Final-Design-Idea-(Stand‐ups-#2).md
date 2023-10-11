@@ -34,7 +34,8 @@ There are five potential sources of study anxiety;  exam anxiety, class presenta
 https://eric.ed.gov/?id=EJ1066077 
 
 Why pair?
-1.Online peer based emotional support:  
+
+1.Online peer-based emotional support:  
 A study using 7Cups, an existing technology platform that provides peer-based online emotional support, to supplement treatment for women with perinatal depression or anxiety highlights how this online tool for online companionship provides accessible and usable support for existing treatments for women with perinatal mood disorders.
 https://mental.jmir.org/2016/1/e11 
 
