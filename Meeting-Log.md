@@ -19,7 +19,7 @@
 
 
 ## Meeting log 25/08/2023
-* Participants:Bingqiang, Ivy, Jiaqi, Yuhong, Solar
+* Participants:Bingqian, Ivy, Jiaqi, Yuhong, Solar
 * Course task:Design proposal
 
 **Meeting Preparation**
