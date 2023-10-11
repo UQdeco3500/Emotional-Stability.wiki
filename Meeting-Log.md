@@ -1,8 +1,8 @@
 ## Our Meeting Log Template
 
 **Meeting Log (Date)**
- Participants:
-
+* Participants:
+* Course task:
 
 **Meeting Preparation**
  * Problem to be solved: problem description
@@ -14,7 +14,8 @@
  Others： 
 
 **Tasks：**
- _Task Name_： Person in charge
+* _Task Name_： Person in charge
+* _Task Name_： Person in charge
 
 
 ## Meeting log 18/09/2023 
