@@ -63,6 +63,14 @@ Why sharing can help?
 Personal experiences are transformed into shared collective experiences, and the individual patient perceives his/her private pain by sharing the experience with other patients.
 https://journals.sagepub.com/doi/abs/10.1177/0957926504038943?casa_token=n8gBYEA8KKwAAAAA:_o_ODiZzXpVFqiiWrtZzranQZ1yA09CKNCRiUCeDo0A-xaKB0tO6tXBU_hLmTIx8fziTZf2b04DH8g 
 
+Design Part:
+
+Why green color?
+Colour preference was shown on both these scales in that symptoms of anxiety were most improved with green.
+https://www.bmj.com/content/2/5707/446.abstract?casa_token=DiLtLSily44AAAAA:UQRf3_J3mczbIMWImYUmzLJbpQ91jqa-vtiKy6Dxj0GIPTg8sNhD_vQzyDUhWj2Byxr5Fn_P5JpD 
+The green colour represents the Heart Chakra.  It’s associated with heart, lungs and immune system, energy, nervous system, mental focus, compassion and empowerment.
+https://www.researchgate.net/profile/Rakesh-Gupta/publication/349426950_COLOR_THERAPY_IN_MENTAL_HEALTH_AND_WELL_BEING/links/6033352aa6fdcc37a84253b0/COLOR-THERAPY-IN-MENTAL-HEALTH-AND-WELL-BEING.pdf 
+
 Future risks:
 1.How to collect objective measures of physical and mental health outcomes online.
 2.How to determine if the skills learned from peers in online networks are meaningful and effective.
