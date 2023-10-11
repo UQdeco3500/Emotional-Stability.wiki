@@ -18,6 +18,22 @@
 * _Task Name_： Person in charge
 
 
+## Meeting log 25/08/2023
+* Participants:
+* Course task:
+
+**Meeting Preparation**
+ * Problem to be solved: problem description
+ * Adjustments to the design: describe design adjustments
+ * Literature and Background Research: list relevant literature or background information
+
+**Meeting Discussion**
+*  Problem Solution：Problem Solution & Future Plan
+*  Others： 
+
+**Tasks：**
+* _Task Name_： Person in charge
+* _Task Name_： Person in charge
 ## Meeting log 18/09/2023 
 
 ### 会议准备
