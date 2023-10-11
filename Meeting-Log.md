@@ -10,8 +10,8 @@
  * Literature and Background Research: list relevant literature or background information
 
 **Meeting Discussion**
- Problem Solution： Problem Solution & Future Plan
- Others： 
+*  Problem Solution：Problem Solution & Future Plan
+*  Others： 
 
 **Tasks：**
 * _Task Name_： Person in charge
