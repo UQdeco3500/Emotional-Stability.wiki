@@ -1,6 +1,7 @@
 ## Our Meeting Log Template
 
 ### Meeting Log (Date)
+Participants:
 
 ### Meeting Preparation
 * Problem to be solved: problem description
@@ -13,8 +14,6 @@ Others：
 
 ### Tasks：
 _Task Name_： Person in charge
-
-
 
 
 ## Meeting log 18/09/2023 
@@ -79,4 +78,5 @@ Ivy：游戏机制设计
 Solar：XD
 Bingqian & yuhong：Arduino
 Jiaqi：Research
+
 
