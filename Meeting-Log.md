@@ -1,20 +1,20 @@
 ## Our Meeting Log Template
 
 **Meeting Log (Date)**
-Participants:
+ Participants:
 
 
 **Meeting Preparation**
-* Problem to be solved: problem description
-* Adjustments to the design: describe design adjustments
-* Literature and Background Research: list relevant literature or background information
+ * Problem to be solved: problem description
+ * Adjustments to the design: describe design adjustments
+ * Literature and Background Research: list relevant literature or background information
 
 **Meeting Discussion**
-Problem Solution： Problem Solution & Future Plan
-Others： 
+ Problem Solution： Problem Solution & Future Plan
+ Others： 
 
 **Tasks：**
-_Task Name_： Person in charge
+ _Task Name_： Person in charge
 
 
 ## Meeting log 18/09/2023 
