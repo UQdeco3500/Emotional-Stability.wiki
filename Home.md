@@ -19,9 +19,10 @@ Here is a description of our project and a tracking of our progress toward compl
 ### Our Design Plan
 <img width="976" alt="image" src="https://github.com/UQdeco3500/Emotional-Stability/assets/110361656/f5dc8669-5ebd-4490-af43-e9d664cf6e37">
 
-# Current progress and work record
+## Current progress and work record
 * Stand-ups #1
 * Stand-ups #2
+* Meeting Log
 
 
 
