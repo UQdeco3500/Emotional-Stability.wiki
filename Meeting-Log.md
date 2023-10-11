@@ -114,13 +114,13 @@ Jiaqi：Research
 
 **Tasks：**
 
-_Rewrite Problem space_: Jiaqi
-_Design Opportunities_：Ivy
-_Roadmap maintain_: Ivy
-_Meeting log_: Ivy
-_Interview Script_: Yuhong
-_Iteration_: Solar
-_Personal_: Bingqian
-_First Research_: Ivy & Solar & Yuhong
-_Second Researc_: Jiaqi
+* _Rewrite Problem space_: Jiaqi
+* _Design Opportunities_：Ivy
+* _Roadmap maintain_: Ivy
+* _Meeting log_: Ivy
+* _Interview Script_: Yuhong
+* _Iteration_: Solar
+* _Personal_: Bingqian
+* _First Research_: Ivy & Solar & Yuhong
+* _Second Researc_: Jiaqi
 
