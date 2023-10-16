@@ -19,11 +19,11 @@
 
 
 ## Meeting log 25/08/2023
-* Participants:Bingqian, Ivy, Jiaqi, Yuhong, Solar
+* Participants: Bingqian, Ivy, Jiaqi, Yuhong, Solar
 * Course task:Design proposal
 
 **Meeting Preparation**
- * Problem to be solved: 确定问题空间，
+ * Problem to be solved: Identify the problem scope
  * Adjustments to the design: describe design adjustments
  * Literature and Background Research: list relevant literature or background information
 
