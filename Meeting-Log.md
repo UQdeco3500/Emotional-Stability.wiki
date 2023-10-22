@@ -114,30 +114,29 @@ Jiaqi：Research
 
 ## Meeting Log 12/09/2023
 
-* Participants: ALL
-* Course task: Design Porcess
+**Participants**: ALL
 
-**Meeting Preparation**
+**Course Task**: Design Process
 
-* Problem to be solved: Documentation, Projecet Details, Arduino Sensor
-* Adjustments to the design process:  Get some feedback from stands-up
+### Meeting Preparation
+- **Problem to be Solved**: Documentation, Project Details, Arduino Sensor
+- **Adjustments to the Design Process**: Get some feedback from stand-ups
 
-**Meeting Discussion**
+### Meeting Discussion
+- **Problem Solution**: 
+  - Assigned work load, Buy a new Arduino Sensor
+- **Others**: Polish Prototype
 
-* Problem Solution：Assigned work load, Buy a new Arduino Sensor
-* Others：Polish Prototype
-
-**Tasks：**
-
-* _Rewrite Problem space_: Jiaqi
-* _Design Opportunities_: Bingqian
-* _Roadmap maintain_: Ivy
-* _Meeting log_: Ivy
-* _Interview Script_: Yuhong
-* _Iteration_: Solar
-* _Personal_: Bingqian
-* _First Research_: Ivy & Solar & Yuhong
-* _Second Research_: Jiaqi
-* _Stand ups#1_: Yuhong
-* _Stand ups#2_: Ivy
+### Tasks
+- **Rewrite Problem Space**: Jiaqi
+- **Design Opportunities**: Bingqian
+- **Roadmap Maintain**: Ivy
+- **Meeting Log**: Ivy
+- **Interview Script**: Yuhong
+- **Iteration**: Solar
+- **Personal**: Bingqian
+- **First Research**: Ivy & Solar & Yuhong
+- **Second Research**: Jiaqi
+- **Stand ups#1**: Yuhong
+- **Stand ups#2**: Ivy
 
