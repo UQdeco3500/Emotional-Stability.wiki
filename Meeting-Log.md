@@ -127,7 +127,7 @@ Solar：XD
 Bingqian & yuhong：Arduino
 Jiaqi：Research
 
-## Meeting Log 12/09/2023
+## Meeting Log 12/10/2023
 
 **Participants**: ALL
 
