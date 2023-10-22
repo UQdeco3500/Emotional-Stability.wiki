@@ -149,7 +149,7 @@ _Note: This page is dedicated to meetings that had a significant impact on the d
 
 - **Mobile Attributes:** Based on the finalized project, either Context-diverse or Context-independent should be selected. Public/private: Interactions between the two individuals remain anonymous. In real life, they might not know each other, with the paired chat and the pet being the only connections.
 
-### Tasks:
+### Tasks
 - Game Mechanic Design: Ivy
 - XD Prototype: Solar
 - Arduino: Yuhong & Bingqian
