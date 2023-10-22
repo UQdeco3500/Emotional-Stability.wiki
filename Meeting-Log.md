@@ -85,33 +85,34 @@
 - Stand-ups 1: ALL
 
 
-## Meeting log 24/09/2023 
+## Meeting Log 24/09/2023
 
-GitHub wiki maintenance _Ivy
-Research
-Video_Yuhong
-Report structure_Solar
+**Participants**: Ivy, Solar, Yuhong, Jiaqi
 
-Opinion:
-Everyone thinks about some opinion and throw the idea here
-Web+physical
+### Meeting Preparation
 
+- **Opinion**: Everyone is to come up with and discuss their ideas, considering a combination of web and physical components.
 
-Ideas (考虑结合Arduino Physical + web prototype)
+### Meeting Discussion
 
-Solar
-羽毛——毛绒球捏在手里（压力传感器）——聊天对话
-传感器覆盖说话——结合温度（营造握住彼此的手共同经历的感觉）——prototype做对话框
+- **Individual Ideas** (Considering the integration of Arduino Physical + web prototype):
 
+  - **Solar**: A feather concept that transitions to a plush ball held in hand (with pressure sensor). As the chat dialogue proceeds, sensors respond to spoken words. This is combined with temperature adjustments to create a sensation reminiscent of holding someone's hand through shared experiences. The prototype would feature a dialogue box.
+  
+  - **Ivy**: Interactive Anxiety-Relief Toy:
+    - **Function**: A physical toy based on Arduino that users can touch, squeeze, or interact with in other ways to alleviate anxiety.
+    - **Possible Social Aspect**: Users can share their toy experiences with others, or team up for interactive games, encouraging mutual anxiety relief.
+    - **Possible Mobile Aspect**: The toy connects to a mobile app, recording user data, and offering mobile-based tips and suggestions.
+  
+  - **Leah**: Bow tie, necktie, ring, bracelet, etc. Users would touch or press these items when feeling anxious.
 
-Ivy
-互动焦虑缓解玩具：
-功能：基于Arduino的物理玩具，可以通过触摸、挤压或其他互动方式来帮助用户缓解焦虑。
-Social属性：用户可以与他人分享自己的玩具使用经验，或者组队进行互动游戏，鼓励彼此缓解焦虑。
-Mobile属性：玩具与手机应用连接，记录用户的使用数据，并提供移动端的提示和建议。
+### Tasks
 
-Leah:
-领结/领带/戒指/手环等，用户感到焦虑时会触摸、按压
+- GitHub wiki maintenance: Ivy
+- Kickstarter Video: Yuhong
+- Report structure: Solar
+- Research: Jiaqi
+
 
 ## Meeting Log 27/09/2023 
 
