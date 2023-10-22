@@ -122,14 +122,14 @@ _Note: This page is dedicated to meetings that had a significant impact on the d
 
 **Course Task:** Design Process
 
-### Meeting Preparation:
+### Meeting Preparation
 - Complete individual tasks to facilitate subsequent communication.
 - Consider functionalities that can be implemented.
 
 **Problem to be Solved:** 
 - Conceptualizing an interactive platform where two individuals collaborate and support each other, particularly when one is feeling anxious.
 
-### Meeting Discussion:
+### Meeting Discussion
 1. **Concept Prototype:** A platform where two individuals jointly take care of a virtual pet. If one user feels down, it affects the pet’s mood. The partner can then support the affected user by taking care of the pet.
 2. **Concept Summary:** Based on literature review, chat therapy, mutual hardships, understanding, and listening can alleviate anxiety. Similar methodologies are used in psychological treatments. For example, self-help groups where an alcoholic and a person with postpartum depression can monitor and accompany each other, self-express, and help overcome each other's issues.
 3. **Idea Elements:** 
