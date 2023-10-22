@@ -24,22 +24,31 @@
 
 
 
-## Meeting log 25/08/2023
-* Participants: Bingqian, Ivy, Jiaqi, Yuhong, Solar
-* Course task:Design proposal
+## Meeting Log 25/08/2023
 
-**Meeting Preparation**
- * Problem to be solved: Identify the problem scope
- * Adjustments to the design: describe design adjustments
- * Literature and Background Research: list relevant literature or background information
+**Participants**: Bingqian, Ivy, Jiaqi, Yuhong, Solar
 
-**Meeting Discussion**
-*  Problem Solution：Problem Solution & Future Plan
-*  Others： 
+**Course Task**: Design proposal
 
-**Tasks：**
-* _Slides(Domain_： Ivy & Solar
-* _Task Name_： Person in charge
+### Meeting Preparation
+- **Problem to be Solved**: Identify the problem scope
+
+### Meeting Discussion
+- **Problem Solution**: 
+  - Read more literature, conduct interviews with potential users, and combine the information from user interviews and literature to determine the angle of the problem.
+- **Others**:
+  - Assign relevant tasks for the Design Proposal.
+
+### Tasks
+- **Slides(Domain, Audience)**: Ivy & Solar
+- **Slides(Audience, Design Opportunity)**: Solar
+- **Slides(Previous attempt, Concept)**: Ivy
+- **Slides(Intro)**: Jiaqi
+- **Slides(Future Design)**: Yuhong
+- **Interview**: Everyone
+- **Research**: Ivy & Solar & Yuhong
+
+
 ## Meeting log 18/09/2023 
 
 ### 会议准备
