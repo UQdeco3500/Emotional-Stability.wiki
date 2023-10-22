@@ -1,3 +1,5 @@
+_Note: This page is dedicated to meetings that had a significant impact on the design process. Intra-team workshops, small discussions and meetings on project details are not fully documented here._
+
 ## Meeting Log (Date)
 
 **Participants**:
