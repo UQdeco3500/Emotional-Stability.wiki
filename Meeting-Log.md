@@ -116,11 +116,11 @@ _Note: This page is dedicated to meetings that had a significant impact on the d
 - Research: Jiaqi
 
 
-**Meeting Log Date:** 27/09/2023
+## Meeting Log 27/09/2023
 
 **Participants:** Ivy, Solar, Yuhong, Jiaqi
 
-**Course Task:** [Not Provided, but might be related to a project for anxious university students]
+**Course Task:** Design Process
 
 **Meeting Preparation:**
 - Complete individual tasks to facilitate subsequent communication.
