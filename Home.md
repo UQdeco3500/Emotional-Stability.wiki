@@ -22,22 +22,24 @@ background:
 Age:22
 Gender: Female
 Educational background: Amanda is currently a graduate student in computer science at a world-renowned university. She has always been passionate about her studies and put a lot of effort into it.
+
 Hobbies: In her free time, Amanda likes to city walk and play games with friends to relax. She finds some comfort in her friends and environment, which helps her manage her anxiety.
+
 Personality Traits:
 Introversion: Amanda tends to be an introvert (I person), and although she enjoys social interaction, it can sometimes be a source of anxiety for her.
+
 Empathetic: Her passion for psychology makes her a compassionate and empathetic listener. She often finds herself helping friends and peers solve problems.
+
 Anxiety: Amanda has suffered from generalized anxiety disorder for many years, which often causes her to overthink and worry about aspects of life, school, and social interactions.
+
 Creativity: She is very creative, and some emotional output is a way for her to relax and guide her emotions.
+
 Resilience: Although Amanda struggles with anxieties, she is determined to overcome them and is willing to try new ways to manage them.
+
 Challenges: Amanda often experiences high levels of anxiety when completing portions of schoolwork and meeting new people during school. Her anxiety was heightened by the pressure of meeting expected academic standards and how to vent to friends. She sometimes feels overwhelmed and alone when dealing with anxiety because she hasn't found a system that truly supports her. (Can't find a suitable person to complain to)
+
 How our project benefits Amanda:
 The match chat feature allows her to connect with someone anonymously, which may make her feel more comfortable discussing her anxiety without fear of being judged. Facing a virtual mood pet is a great way to connect with someone and create a sense of shared responsibility, helping to reduce her anxiety. The emotional pet's physical form provides her with a comfortable, tangible connection to a virtual support system. Amanda represents a college student who is passionate about psychology, emotionally aware and empathetic, but struggles with anxiety. Our program could provide her with a safe space to connect with others, share experiences and seek mutual support, which aligned with her desire to overcome her anxiety and help others in similar situations.
-
-
-
-
-
-
 
 ## **Design Opportunities：**
 
