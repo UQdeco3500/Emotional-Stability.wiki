@@ -17,7 +17,7 @@ Mental health issues, especially anxiety, are becoming more common among college
 
 ![WeChat8d6871437960811f5228bb06f6c9a306](https://github.com/UQdeco3500/Emotional-Stability/assets/112357850/1b722304-ec36-46a4-8e75-5ff6633b7ec0)
 
-# What we know about our users
+**What we know about our users**
 Name:Amanda
 
 Age:22
@@ -44,7 +44,7 @@ Challenges: Amanda often experiences high levels of anxiety when completing port
 How our project benefits Amanda:
 The match chat feature allows her to connect with someone anonymously, which may make her feel more comfortable discussing her anxiety without fear of being judged. Facing a virtual mood pet is a great way to connect with someone and create a sense of shared responsibility, helping to reduce her anxiety. The emotional pet's physical form provides her with a comfortable, tangible connection to a virtual support system. Amanda represents a college student who is passionate about psychology, emotionally aware and empathetic, but struggles with anxiety. Our program could provide her with a safe space to connect with others, share experiences and seek mutual support, which aligned with her desire to overcome her anxiety and help others in similar situations.
 
- # **Design Opportunities：**
+**Design Opportunities：**
 
 Background: 
 College life often presents many challenges, from academic stress to social anxiety, which can seriously impact students' mental health. Recognizing the need for support systems to address these issues, we leveraged the unique concept of virtual interaction and shared emotional experiences. This concept allows college students to connect, empathize, and overcome anxiety together. To turn this concept into reality, we needed to design a platform that was user-friendly, engaging, and inclusive.
