@@ -50,10 +50,10 @@ College students who feel anxious
 Design Opportunity: 
 Our design opportunity is to create a platform that caters to college students with health anxiety issues plus a physical external prototype. 
 
-The platform will achieve the following main goals: 
-Safe and Anonymous Matchmaking Chat: Design a safe and private chat feature that allows users to connect anonymously, promoting open discussions about their anxieties without fear of judgment. 
-Share emotional health through virtual emotional pets: Develop an innovative system where users can jointly adopt and care for virtual emotional pets that represent their shared emotional states. 
-Create physical prototypes of these emotion pets: Provide a tangible connection to virtual support systems and encourage real-life interaction. 
+The platform will achieve the following main goals: 
+* Safe and Anonymous Matchmaking Chat: Design a safe and private chat feature that allows users to connect anonymously, promoting open discussions about their anxieties without fear of judgment. 
+* Share emotional health through virtual emotional pets: Develop an innovative system where users can jointly adopt and care for virtual emotional pets that represent their shared emotional states. 
+* Create physical prototypes of these emotion pets: Provide a tangible connection to virtual support systems and encourage real-life interaction. 
 
 ### Previous Attempt & Concept
 <img width="976" alt="image" src="https://github.com/UQdeco3500/Emotional-Stability/assets/110361656/6c0cc80c-00d2-4a80-aafc-cb996afa63a0">
