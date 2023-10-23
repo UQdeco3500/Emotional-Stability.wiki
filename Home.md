@@ -2,7 +2,7 @@ _Welcome to the Emotional-Stability wiki!_
 
 Here is a description of our project and a tracking of our progress toward completion.
 
-## Design Proposal
+## Intital Design Proposal & Team
 
 ### Our Team
 <img width="976" alt="image" src="https://github.com/UQdeco3500/Emotional-Stability/assets/110361656/fe6fd3e5-1837-4c43-bad3-d2aebb09c43c">
