@@ -18,6 +18,7 @@ Mental health issues, especially anxiety, are becoming more common among college
 ![WeChat8d6871437960811f5228bb06f6c9a306](https://github.com/UQdeco3500/Emotional-Stability/assets/112357850/1b722304-ec36-46a4-8e75-5ff6633b7ec0)
 
 **What we know about our users**
+
 Name:Amanda
 
 Age:22
