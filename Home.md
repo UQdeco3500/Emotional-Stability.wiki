@@ -24,6 +24,104 @@ Mental health issues, especially anxiety, are becoming more common among college
 ### Our Design Plan
 <img width="976" alt="image" src="https://github.com/UQdeco3500/Emotional-Stability/assets/110361656/f5dc8669-5ebd-4490-af43-e9d664cf6e37">
 
-## Stage One
-- The first stage will be iterated based on the feedback received from the initial presentation and will involve conducting further research to support the brainstorming process.
+
+
+## Stage 1: Feedback from Teaching Team
+
+### Stage One Iteration:
+The first stage will be iterated based on the feedback received from the initial presentation and will involve conducting further research to support the brainstorming process.
+
+### Feedback from the Teaching Team:
+
+1. **Broader Context for Social Anxiety:**
+   - The project should pay attention to a broader context for social anxiety, providing a clearer description of the reasons and consequences of social anxiety.
+
+2. **Understanding Social Anxiety:**
+   - It is essential to find out how many people are suffering from social anxiety and understand the characteristics of social anxiety.
+
+3. **Alignment with Social and Mobile Concerns:**
+   - The design opportunity should align more closely with social and mobile concerns. While wearable devices are proposed, the opportunity description should address the social and mobile contexts in which the wearer finds themselves. Consider explaining scenarios for applying wearable devices to suit context-aware situations.
+
+4. **Challenges of Detecting Anxiety with Wearable Devices:**
+   - Using wearable devices to detect anxiety is challenging, as the same physiological markers can be confused with other factors, such as physical exertion.
+
+5. **Addressing Varied Anxiety Levels:**
+   - It is important to be aware that different levels of anxiety may require different approaches to address and resolve. Explain why a patient would choose your design as an alternative.
+
+6. **Involving Multiple Stakeholders:**
+   - Consider involving various stakeholders and individuals in the process of addressing and solving anxiety.
+
+7. **Research Methods:**
+   - Social anxiety may impact interviews, and deeper insights may be gained through diary studies or cultural probes.
+
+8. **Consideration of Human Impact:**
+   - Consider whether the design will have a broader impact on human issues in a larger context.
+
+## Stage 2: Research Record and Interviews
+
+### 1. Background Research:
+   - Define social anxiety more comprehensively, including symptoms, effects, and possible causes.
+   - Focus on specific social anxiety contexts, such as workplace or school.
+   - Emphasize the connection between social and mobility in the design.
+
+### 2. Other Related Researches:
+   - Provide specific application scenarios for the product.
+   - Clarify the product's positioning as an aid, not a replacement for professional help.
+   - Conduct user interviews to gather real user insights.
+
+## 3. Interview Result and Discussion
+
+1. **Anxieties on Campus:**
+   - Participants experience anxiety in various university situations.
+
+2. **Self-Relieving Method:**
+   - Participants use methods like deep breathing and seeking support to relieve anxiety.
+
+3. **Potential Solution:**
+   - Potential solutions involve transferring attention and providing support.
+
+4. **Planning for Next Stage:**
+   - Focus on testing potential solutions and conducting more interviews.
+
+## Stage 2: Idea - Pair/My Stranger Friend
+
+### Concept (Solar):
+- Design an interactive platform for college students with anxiety issues.
+- Users can chat and confide, going through difficulties together.
+- Evolve a pet character to represent mood and provide support.
+
+### Social Properties:
+- Awareness, Collaboration, Coordination, Conversation, Interaction, Synchronous/Asynchronous.
+- Context-diverse/Context-independent, Public/Private settings.
+
+## Research (Jiaqi):
+- Background on the mental health of college students.
+- Study sources of study anxiety.
+- Benefits of online peer-based emotional support and pet therapy.
+
+## Game Logic (Ivy):
+
+### Pet Growth Interaction Game Mechanics:
+
+1. **Registration Matching System**:
+   - Matching Dimensions.
+   - Pet Morphology.
+
+2. **Pet Presentation**:
+   - Initial Attributes.
+   - Growth Mechanism.
+
+## Digital Prototype (Pair chat) (Xd) (Solar):
+- Dialog box UI with text chat and pet status display.
+
+## Physical Prototype (Arduino) (Yuhong & Bingqian):
+- Interaction using flex sensors and LED lights.
+
+## Stage Conclusion:
+- Confirmed direction for an interactive platform to support college students with anxiety.
+- Considered feedback from teaching team.
+- Conducted background research and interviews.
+- Developed a concept, game mechanics, and prototypes for the next stage.
+
+
 
