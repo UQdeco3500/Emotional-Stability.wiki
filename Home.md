@@ -85,7 +85,7 @@ The first stage will be iterated based on the feedback received from the initial
 
 ### Current Solution
 Use a online chatting room that users could anonymous match each other to talk about their anxiety stuff or transfer attention to stop anxiety.
-
+The XD Link: https://xd.adobe.com/view/1bc0959a-ae47-4fa8-a231-6a1556800dac-4e93/
 <img width="610" alt="1698332980079" src="https://github.com/UQdeco3500/Emotional-Stability/assets/143042450/1d5485e2-4f83-466d-8354-bc0f5ac2eea4">
 
 
@@ -124,7 +124,6 @@ Use a online chatting room that users could anonymous match each other to talk a
 ---
 
 ### Digital prototype （Pair chat）（Xd）（Solar）
-The XD Link: https://xd.adobe.com/view/1bc0959a-ae47-4fa8-a231-6a1556800dac-4e93/
 The dialog box ui consists of two parts, one is the traditional text chat interface and the other is the interface to show the status of your pet.<br>
 <img width="910" alt="b510fa1632c02ef25d9847514ccfd74" src="https://github.com/UQdeco3500/Emotional-Stability/assets/143042450/29bcd3b4-1baf-4ecd-acd3-bcd5128b5097"> <br>
 
