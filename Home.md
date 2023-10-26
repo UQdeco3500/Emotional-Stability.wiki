@@ -83,45 +83,50 @@ The first stage will be iterated based on the feedback received from the initial
 4. **Planning for Next Stage:**
    - Focus on testing potential solutions and conducting more interviews.
 
-## Stage 2: Idea - Pair/My Stranger Friend
+## Stage 2
+### Game Logic （Ivy）
 
-### Concept (Solar):
-- Design an interactive platform for college students with anxiety issues.
-- Users can chat and confide, going through difficulties together.
-- Evolve a pet character to represent mood and provide support.
+**Pet Growth Interaction Game Mechanics**
 
-### Social Properties:
-- Awareness, Collaboration, Coordination, Conversation, Interaction, Synchronous/Asynchronous.
-- Context-diverse/Context-independent, Public/Private settings.
+---
 
-## Research (Jiaqi):
-- Background on the mental health of college students.
-- Study sources of study anxiety.
-- Benefits of online peer-based emotional support and pet therapy.
+**1. Registration Matching System**
+- **Matching Dimensions**:
+  - **Anxiety Origin**: Social, Academic, Others.
+  - **Anxiety Frequency**: Often, Sometimes, Rarely.
+  - **Time Preference**: Morning, Afternoon, Evening.
+- **Pet Morphology**: Despite having the matching dimensions, players will only be presented with 2-3 pet morphology options. These pets all have a fluffy appearance.
 
-## Game Logic (Ivy):
+---
 
-### Pet Growth Interaction Game Mechanics:
+**2. Pet Presentation**
+- **Initial Attributes**:
+  - **Growth Level**: Starts at 0. Daily interactions and support between the player and the pet promote its growth, allowing it to evolve into higher-level forms. As it grows, the interaction forms with Arduino become richer.
+  - **Care Level Bar**: Replacing the health mechanism, this bar more positively shows the level of care. The more intimate the interaction with the pet, the larger the increase in the care level bar.
+  - **Customization Options**: Allows users to customize the pet to some extent, such as naming, choosing colors, etc.
+  
+- **Growth Mechanism**:
+  - **Daily Care**:
+    - Greet daily.
+    - Reflect the player's mood.
+    - Petting (indicated with light feedback).
+  - **Mutual Support**:
+    - Express anxiety through the pet.
+    - Anxiety is cared for and responded to.
+    - Chat with a partner (another player or AI) via the pet (possible feedback includes sound, temperature, etc.).
 
-1. **Registration Matching System**:
-   - Matching Dimensions.
-   - Pet Morphology.
+---
 
-2. **Pet Presentation**:
-   - Initial Attributes.
-   - Growth Mechanism.
+### Digital prototype （Pair chat）（Xd）（Solar）
+The dialog box ui consists of two parts, one is the traditional text chat interface and the other is the interface to show the status of your pet.<br>
 
-## Digital Prototype (Pair chat) (Xd) (Solar):
-- Dialog box UI with text chat and pet status display.
+### Physical Prototype （Arduino） （Yuhong & Bingqian）
+Trying to use flex sensor, LED light with Arduino to realize the interaction
+The current interaction is using the flex sensor to simulate the touching on the toy, then the LED light would blink. In this case, the user would be aware of the other user is under anxiety condition.
 
-## Physical Prototype (Arduino) (Yuhong & Bingqian):
-- Interaction using flex sensors and LED lights.
-
-## Stage Conclusion:
-- Confirmed direction for an interactive platform to support college students with anxiety.
-- Considered feedback from teaching team.
-- Conducted background research and interviews.
-- Developed a concept, game mechanics, and prototypes for the next stage.
+---
+### Stage Conclusion
+At this stage of the project we confirmed our direction to design an interactive platform for college students with anxiety issues. Through a matching system, students can find another partner with similar anxiety issues to chat privately and raise a virtual pet together. This pet will change based on both partners' moods and mutual interactions, providing an opportunity for both partners to care for and support each other. Through literature research, the team found benefits of online peer support, pet therapy, and shared experiences for anxiety relief, and provided color and form suggestions for the pet and UI design. The project team is also developing two prototypes: a digital prototype (for the chat interface) and a physical prototype (a real-time interactive simulation using an Arduino).
 
 
 
