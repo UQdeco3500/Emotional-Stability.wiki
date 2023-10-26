@@ -83,7 +83,7 @@ The first stage will be iterated based on the feedback received from the initial
 4. **Planning for Next Stage:**
    - Focus on testing potential solutions and conducting more interviews.
 
-###Current Solution
+### Current Solution
 Use a online chatting room that users could anonymous match each other to talk about their anxiety stuff or transfer attention to stop anxiety.
 
 <img width="610" alt="1698332980079" src="https://github.com/UQdeco3500/Emotional-Stability/assets/143042450/1d5485e2-4f83-466d-8354-bc0f5ac2eea4">
