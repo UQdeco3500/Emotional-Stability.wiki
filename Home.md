@@ -144,5 +144,22 @@ At this stage of the project we confirmed our direction to design an interactive
 ### Explanatory App
 
 ### Physical Dolls 
+## Digital prototyping
+## Physical prototyping (Significant Part)
+In a word, this physical toys would become a long-distance method for a pair to make connections remotely. Also, making a empathy and supportive experience.
 
+<img width="498" alt="1698308140207" src="https://github.com/UQdeco3500/Emotional-Stability/assets/143042450/518bfaa4-9092-4442-9a59-12091ee4e3c3">
+
+
+- The physical component consists of a doll equipped with Arduino flex sensors and LEDs.
+- Each pair of users would have one physical doll.
+- When user A presses on their toy (toy A), the LED on the corresponding toy (toy B) blinks. This signals to user B that user A is seeking support, and vice versa.
+
+<img width="667" alt="1698311319853" src="https://github.com/UQdeco3500/Emotional-Stability/assets/143042450/a54aa44d-2272-47af-a121-f11c2d77d8e0">
+
+
+- At this time, user B could try to connect with user A.
+
+
+*The using process can be found in the Kickstarter video.*
 
