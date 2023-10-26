@@ -1,6 +1,7 @@
 _Welcome to the Emotional-Stability wiki!_
 
 Here is a description of our project and a tracking of our progress toward completion.
+https://youtu.be/67DgnWMvb2Q
 ## Promotional Material
 ### Poster
 ![](https://i.postimg.cc/Y9Mx7Mbw/Be-Pair.png)
