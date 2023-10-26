@@ -151,7 +151,8 @@ At this stage of the project we confirmed our direction to design an interactive
 
 In a word, this physical toys would become a long-distance method for a pair to make connections remotely. Also, making a empathy and supportive experience.
 
-<img width="498" alt="1698308140207" src="https://github.com/UQdeco3500/Emotional-Stability/assets/143042450/518bfaa4-9092-4442-9a59-12091ee4e3c3">
+<img width="296" alt="1698333921161" src="https://github.com/UQdeco3500/Emotional-Stability/assets/143042450/c5b22cf1-8782-4e5c-80d6-368ff6106880">
+
 
 
 - The physical component consists of a doll equipped with Arduino flex sensors and LEDs.
