@@ -57,7 +57,7 @@ The first stage will be iterated based on the feedback received from the initial
 8. **Consideration of Human Impact:**
    - Consider whether the design will have a broader impact on human issues in a larger context.
 
-## Stage 2: Research Record and Interviews
+###  Research Record and Interviews
 
 ### 1. Background Research:
    - Define social anxiety more comprehensively, including symptoms, effects, and possible causes.
