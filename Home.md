@@ -24,10 +24,6 @@ Mental health issues, especially anxiety, are becoming more common among college
 ### Our Design Plan
 <img width="976" alt="image" src="https://github.com/UQdeco3500/Emotional-Stability/assets/110361656/f5dc8669-5ebd-4490-af43-e9d664cf6e37">
 
-## Current progress and work record
-* Stand-ups #1
-* Stand-ups #2
-* Meeting Log
-
-
+## Stage One
+- The first stage will be iterated based on the feedback received from the initial presentation and will involve conducting further research to support the brainstorming process.
 
