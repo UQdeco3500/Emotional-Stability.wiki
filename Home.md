@@ -124,9 +124,8 @@ The dialog box ui consists of two parts, one is the traditional text chat interf
 ### Physical Prototype （Arduino） （Yuhong & Bingqian）
 Trying to use flex sensor, LED light with Arduino to realize the interaction
 The current interaction is using the flex sensor to simulate the touching on the toy, then the LED light would blink. In this case, the user would be aware of the other user is under anxiety condition. <br>
-![9c82c50008e48d137b3bbb11575d720](https://github.com/UQdeco3500/Emotional-Stability/assets/143042450/00e8b2f5-63b6-42d2-bfc4-8986c3b0abea)<br>
+<img width="572" alt="1698332542533" src="https://github.com/UQdeco3500/Emotional-Stability/assets/143042450/ee86c795-357a-4e24-a4c5-f0e0e67bf6ab">
 
-![aea4b794d30d02048680b21a12359c7](https://github.com/UQdeco3500/Emotional-Stability/assets/143042450/4bb66108-ef81-4605-a2b4-7f6980f18944)
 
 
 ---
