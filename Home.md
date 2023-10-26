@@ -119,14 +119,24 @@ The first stage will be iterated based on the feedback received from the initial
 
 ### Digital prototype （Pair chat）（Xd）（Solar）
 The dialog box ui consists of two parts, one is the traditional text chat interface and the other is the interface to show the status of your pet.<br>
+<img width="910" alt="b510fa1632c02ef25d9847514ccfd74" src="https://github.com/UQdeco3500/Emotional-Stability/assets/143042450/29bcd3b4-1baf-4ecd-acd3-bcd5128b5097"> <br>
 
 ### Physical Prototype （Arduino） （Yuhong & Bingqian）
 Trying to use flex sensor, LED light with Arduino to realize the interaction
-The current interaction is using the flex sensor to simulate the touching on the toy, then the LED light would blink. In this case, the user would be aware of the other user is under anxiety condition.
+The current interaction is using the flex sensor to simulate the touching on the toy, then the LED light would blink. In this case, the user would be aware of the other user is under anxiety condition. <br>
+![9c82c50008e48d137b3bbb11575d720](https://github.com/UQdeco3500/Emotional-Stability/assets/143042450/00e8b2f5-63b6-42d2-bfc4-8986c3b0abea)<br>
+
+![aea4b794d30d02048680b21a12359c7](https://github.com/UQdeco3500/Emotional-Stability/assets/143042450/4bb66108-ef81-4605-a2b4-7f6980f18944)
+
 
 ---
 ### Stage Conclusion
 At this stage of the project we confirmed our direction to design an interactive platform for college students with anxiety issues. Through a matching system, students can find another partner with similar anxiety issues to chat privately and raise a virtual pet together. This pet will change based on both partners' moods and mutual interactions, providing an opportunity for both partners to care for and support each other. Through literature research, the team found benefits of online peer support, pet therapy, and shared experiences for anxiety relief, and provided color and form suggestions for the pet and UI design. The project team is also developing two prototypes: a digital prototype (for the chat interface) and a physical prototype (a real-time interactive simulation using an Arduino).
 
+## Final Prototype
+
+### Explanatory App
+
+### Physical Dolls 
 
 
