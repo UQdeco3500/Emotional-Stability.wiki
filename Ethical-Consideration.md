@@ -25,6 +25,6 @@
   - Avoid exploiting users' mental health concerns for profit.
   - Promote the system ethically and responsibly.
 
-## Continuous improvement:
+## Continuous Improvement:
   - Conduct rigorous user testing and gather feedback to continuously improve the system.
   - Ensure that user feedback and concerns are addressed promptly.
