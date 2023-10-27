@@ -145,14 +145,60 @@ At this stage of the project we confirmed our direction to design an interactive
 
 ## Final Prototype
 
-### Explanatory App
+## Digital prototyping
 
-### Physical Dolls 
 
+An explanatory application complements the physical product and offers a user-friendly experience designed to reduce anxiety. The app's UI is centered around soothing colors to promote a calming atmosphere.
+
+### User Registration
+
+- **Sign-up Function**: Users can easily create their accounts.
+
+- **Anonymous Avatar**: Each user is randomly assigned an anonymous avatar and name for privacy, but they are free to customize them to their liking.
+
+### Matching Process
+
+- **Questionnaire**: Users provide their previous experiences and details about their anxiety-related issues.
+
+- **Automated Pairing**: The app suggests the most suitable pair based on the questionnaire responses, but users are not obligated to accept the suggestion.
+
+- **Manual Matching**: Users have the autonomy to manually match with another user by clicking on their avatar.
+
+- **Caution Prompt**: Before confirming a match, users receive a reminder to carefully consider their decision.
+
+- **Backup Plan**: If one of the pair members becomes inactive, the user can match with another pair as a backup plan.
+<img width="893" alt="sign in and match pair" src="https://github.com/UQdeco3500/Emotional-Stability/assets/142967187/f48bed40-7c91-472a-9d0b-b67f6cea19b3">
+
+### Private Chat
+
+- **Privacy Protection**: Once a pair successfully matches, they can chat privately within the application with images blurred to safeguard privacy.
+
+### Simulated Online Pet
+
+- **Virtual Pet**: Each pair enjoys the company of a simulated online pet that they can check and care for.
+
+- **Mood Adjustment**: Users can customize the anxiety or mood condition value, directly impacting the simulated pet's health.
+
+- **Interactive Growth**: As the growth value of the pet increases, users unlock more interactions with the pet.
+<img width="744" alt="pet and mood" src="https://github.com/UQdeco3500/Emotional-Stability/assets/142967187/d8baa6d9-257d-4224-8809-73a971e9669d">
+
+### Anxiety Evaluation
+
+- **Professional Evaluation**: An external professional link is available to assess anxiety if needed.
+
+This application not only facilitates connections between users but also offers valuable features to enhance their mental well-being and support for anxiety-related challenges.
+
+
+<img width="443" alt="interaction between pair" src="https://github.com/UQdeco3500/Emotional-Stability/assets/142967187/edc4bafe-7d15-4e3c-8baa-57c05563e789">
+
+
+
+
+
+## Physical prototyping (Significant Part)
 In a word, this physical toys would become a long-distance method for a pair to make connections remotely. Also, making a empathy and supportive experience.
 
-<img width="296" alt="1698333921161" src="https://github.com/UQdeco3500/Emotional-Stability/assets/143042450/c5b22cf1-8782-4e5c-80d6-368ff6106880">
-
+<img width="296" alt="1698333921161" src="https://github.com/UQdeco3500/Emotional-Stability/assets/143042450/5c321329-cdfb-48fb-851e-337fb9bb601d">
 
 
 - The physical component consists of a doll equipped with Arduino flex sensors and LEDs.
