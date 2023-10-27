@@ -11,7 +11,9 @@
 
 # End of project:
 ## Privacy and Data Security:
-  - The accompanying application records users' personal data, and we ensure strong data encryption and protection to protect users' personal and sensitive information. Be transparent about data collection and storage practices in your privacy policy. We will always allow users to opt in or out of all data sharing at any time and clearly inform them how their data will be used.
+  - Users can choose to remain anonymous when using random matching to protect their privacy. 
+  - We will always allow users to opt in or out of all data sharing at any time and clearly inform them how their data is used.
+  - The app records the user's personal data, including changes in mood and time of day. We ensure strong data encryption and protection to protect users' personal and sensitive information. We are transparent about our data collection and storage practices in our privacy policy. 
 
 ## Informed Consent：
   - When using the companion app, users are asked whether to share their data, emotions or any personal information before sharing it to ensure informed consent is provided.
